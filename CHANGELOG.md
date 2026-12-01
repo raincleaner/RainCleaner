@@ -2,6 +2,13 @@
 
 All notable changes to Rain Cleaner. The same list, in 13 languages, is at https://raincleaner.eu/changelog .
 
+## 2.24.0 — 2026-12-01
+
+- A Lifetime licence works forever on its PC, also without the internet: it is checked offline by its signature alone (Monthly and Yearly keep the 30-day online check).
+- Yearly and Lifetime can also be paid with PayPal (one-time payment), from the Pro page and from the card at the end of the free week, where Lifetime now comes first.
+- Prices and any running offer in the program come from the Rain Cleaner server, so the program shows exactly what the payment page charges, and no offer when none is running.
+- New, optional: when the free Pro week starts you can leave an e-mail address for a reminder 2 days before it ends and for holiday offers (unticked consent box, double opt-in, one-click unsubscribe in every mail). No prices changed.
+
 ## 2.23.0 — 2026-11-13
 
 - The end of the free Pro week is clearer: in the last days of the trial and after it, the home screen card shows what Rain Cleaner did on this PC during the week, now also driver updates installed and changes undone, all counted from History.

@@ -2,6 +2,14 @@
 
 All notable changes to Rain Cleaner. The same list, in 13 languages, is at https://raincleaner.eu/changelog .
 
+## 2.25.0 — 2026-12-09
+
+- New: Rain Quantum Security page. Rain Quantum Audit (free for everyone) checks this PC read-only for outdated cryptography: weak or expiring certificates, old SSL/TLS versions, SMBv1, NTLMv1 and WDigest.
+- With Pro Plus: an encrypted Vault for files and folders (also on a USB drive), automatic encrypted Backups (daily or weekly, run as you, no password stored) and Share: protected .rqs files only the people you choose can open, signed so changes are detected.
+- Crypto: AES-256-GCM, Argon2id for passwords, NIST post-quantum ML-KEM-768 and ML-DSA-65 from established libraries (BouncyCastle, .NET). Everything stays on your PC. Opening files you already encrypted is always free.
+- Companies: Rain Quantum Business (EUR 49 per PC per year) adds a company recovery key and a signed encryption policy. Pro Plus Monthly can now also be paid with PayPal.
+- Not independently audited yet; no encryption is unbreakable.
+
 ## 2.24.0 — 2026-12-01
 
 - A Lifetime licence works forever on its PC, also without the internet: it is checked offline by its signature alone (Monthly and Yearly keep the 30-day online check).

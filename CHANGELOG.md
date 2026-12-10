@@ -2,6 +2,10 @@
 
 All notable changes to Rain Cleaner. The same list, in 13 languages, is at https://raincleaner.eu/changelog .
 
+## 2.25.1 — 2026-12-10
+
+- Your Pro licence now stays active when you rename your PC or change the size of drive C:. Until now the program took it for a different PC and the key could show "already in use". Existing licences move over by themselves the next time the program is online.
+
 ## 2.25.0 — 2026-12-09
 
 - New: Rain Quantum Security page. Rain Quantum Audit (free for everyone) checks this PC read-only for outdated cryptography: weak or expiring certificates, old SSL/TLS versions, SMBv1, NTLMv1 and WDigest.

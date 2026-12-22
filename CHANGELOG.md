@@ -2,6 +2,10 @@
 
 All notable changes to Rain Cleaner. The same list, in 13 languages, is at https://raincleaner.eu/changelog .
 
+## 2.29.1 — 2026-12-22
+
+- Decoy files of the protection (“do not delete”) are now hidden on the desktop and in Documents, Downloads and Pictures; those in Music and Videos stay visible. Decoys that are already there are hidden when protection starts. While something runs, the app now simply asks you to wait.
+
 ## 2.29.0 — 2026-12-22
 
 - A new look for all pages: dark blue, clearer cards, larger numbers and better contrast. All functions stay where they were. Turning protection off now also removes its decoy files (“do not delete”), and so does uninstalling. A copy of Rain Cleaner that was changed by someone else now says so.

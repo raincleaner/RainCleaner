@@ -2,6 +2,10 @@
 
 All notable changes to Rain Cleaner. The same list, in 13 languages, is at https://raincleaner.eu/changelog .
 
+## 2.29.0 — 2026-12-22
+
+- A new look for all pages: dark blue, clearer cards, larger numbers and better contrast. All functions stay where they were. Turning protection off now also removes its decoy files (“do not delete”), and so does uninstalling. A copy of Rain Cleaner that was changed by someone else now says so.
+
 ## 2.28.0 — 2026-12-22
 
 - After a clean, a clear card now shows how much space was freed, what Pro would do from then on, its price and any running offer. “Not now” hides it for 14 days. Cleaning stays free. The overview also shows a running offer, and the old price is struck through correctly.

@@ -2,6 +2,10 @@
 
 All notable changes to Rain Cleaner. The same list, in 13 languages, is at https://raincleaner.eu/changelog .
 
+## 2.30.0 — 2026-12-22
+
+- The Drivers page now shows the updates that were found when the program started, so you do not have to check a second time. Questions such as “Clean selected?” have the program's own look and language. If the free week was already used on a PC, the program now says so and shows the plans, instead of asking you to try again. New free weeks install 1 driver of your choice; a week that is already running keeps everything.
+
 ## 2.29.1 — 2026-12-22
 
 - Decoy files of the protection (“do not delete”) are now hidden on the desktop and in Documents, Downloads and Pictures; those in Music and Videos stay visible. Decoys that are already there are hidden when protection starts. While something runs, the app now simply asks you to wait.

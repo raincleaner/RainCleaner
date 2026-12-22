@@ -2,6 +2,10 @@
 
 All notable changes to Rain Cleaner. The same list, in 13 languages, is at https://raincleaner.eu/changelog .
 
+## 2.27.0 — 2026-12-22
+
+- The Clean page can search your own folders for large files and for duplicates, compared by their whole content. Searching is free, and so is moving a single large file to the Recycle Bin; moving all copies in one step is part of Pro. The Pro page shows Free, Pro and Pro Plus side by side. Fixed: the weekly automatic cleaning was never started; it now runs on time, and later if the PC was off. Cleaning category descriptions are translated into all 13 languages, and many pages are tidier in small windows. Also fixed: on a slow PC an update could be cancelled and leave no Rain Cleaner installed; now it goes through, and an update that fails keeps the old version.
+
 ## 2.26.0 — 2026-12-11
 
 - When the free Pro week ends, a “Your Pro week” summary shows what Pro did on this PC: GB cleaned by the autopilot, driver updates installed, changes you can still undo and startup programs handled. Only real numbers from History; a line with 0 is left out. During the week you can leave an optional e-mail for two mails (2 days before the end and on the last day). On the free version the driver check now says how many updates it found; installing them is part of Pro, and emergency network and Wi-Fi drivers stay free.

@@ -2,6 +2,10 @@
 
 All notable changes to Rain Cleaner. The same list, in 13 languages, is at https://raincleaner.eu/changelog .
 
+## 2.30.1 — 2026-12-23
+
+- Starting the free week, activating a key and checking for updates now also work on networks with a broken IPv6 connection. Before, the program could report no connection although the browser worked. The preview now says “Would free” instead of “Freed”, because nothing has been deleted yet.
+
 ## 2.30.0 — 2026-12-22
 
 - The Drivers page now shows the updates that were found when the program started, so you do not have to check a second time. Questions such as “Clean selected?” have the program's own look and language. If the free week was already used on a PC, the program now says so and shows the plans, instead of asking you to try again. New free weeks install 1 driver of your choice; a week that is already running keeps everything.

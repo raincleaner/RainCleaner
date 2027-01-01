@@ -2,6 +2,10 @@
 
 All notable changes to Rain Cleaner. The same list, in 13 languages, is at https://raincleaner.eu/changelog .
 
+## 2.31.0 — 2027-01-01
+
+- New: Privacy Cleaner (Pro Plus) removes browser history, cookies, cache and open tabs by browser and by kind, after a preview. Advanced Duplicate Finder (Pro) compares content, filters by file type, lets you choose folders and shows every copy before it goes to the Recycle Bin. Complete App Uninstaller is now free: it runs the program's own uninstaller and lists what was left behind before anything is removed. “Select all” in every list, and progress bars with real percentages where Windows reports them. The installer is smaller.
+
 ## 2.30.1 — 2026-12-23
 
 - Starting the free week, activating a key and checking for updates now also work on networks with a broken IPv6 connection. Before, the program could report no connection although the browser worked. The preview now says “Would free” instead of “Freed”, because nothing has been deleted yet.
